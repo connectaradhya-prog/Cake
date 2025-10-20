@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sweet Delights - Cakes</title>
+  <style>
+    /* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600&display=swap');
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background: linear-gradient(to bottom, #fffaf0, #fceae8);
+  color: #4b2e2e;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+header {
+  background: linear-gradient(to right, #ffb6b9, #fae3d9);
+  text-align: center;
+  padding: 2rem 1rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 3rem;
+  margin: 0;
+  color: #6b3e3e;
+}
+
+nav a {
+  color: #6b3e3e;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #b94e4e;
+}
+
+section {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: auto;
+  animation: fadeSlideUp 1s ease-out;
+}
+
+h2 {
+  font-family: 'Pacifico', cursive;
+  font-size: 2.2rem;
+  color: #d46a6a;
+  margin-bottom: 1rem;
+}
+
+ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+ul li:hover {
+  transform: scale(1.05);
+}
+
+ul li img {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 0.5rem;
+}
+
+form {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+form label {
+  font-weight: bold;
+  color: #4b2e2e;
+}
+
+form input, form select, form textarea, form button {
+  width: 100%;
+  margin: 0.5rem 0 1rem;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+form button {
+  background: #d46a6a;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+form button:hover {
+  background: #b94e4e;
+  transform: scale(1.05);
+}
+
+footer {
+  background: #4b2e2e;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
+
+/* Animation */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Additional Animations */
+@keyframes fadeScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes bounceIn {
+  0% {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes ripple {
+  0% {
+    box-shadow: 0 0 0 0 rgba(212, 106, 106, 0.4);
+  }
+  100% {
+    box-shadow: 0 0 0 20px rgba(212, 106, 106, 0);
+  }
+}
+
+/* Apply to header */
+header {
+  animation: fadeScale 1s ease-out;
+}
+
+/* Navigation hover underline */
+nav a {
+  position: relative;
+}
+nav a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background: #b94e4e;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+nav a:hover::after {
+  transform: scaleX(1);
+}
+
+/* Cake cards bounce in */
+ul li {
+  animation: bounceIn 0.8s ease-out;
+}
+
+/* Form input focus glow */
+form input:focus, form select:focus, form textarea:focus {
+  border-color: #d46a6a;
+  box-shadow: 0 0 8px rgba(212, 106, 106, 0.3);
+  transition: box-shadow 0.3s ease;
+}
+
+/* Button hover pulse */
+form button:hover {
+  animation: ripple 0.6s linear;
+}
+
+/* Footer fade-in */
+footer {
+  animation: fadeSlideUp 1s ease-out;
+}
+
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>🎂 Sweet Delights</h1>
+    <p>Delicious cakes for every occasion</p>
+    <nav>
+      <a href="#cakes">Our Cakes</a>
+      <a href="#about">About Us</a>
+      <a href="#order">Order Now</a>
+    </nav>
+  </header>
+
+  <!-- Cakes Section -->
+  <section id="cakes">
+    <h2>🍰 Our Cakes</h2>
+    <ul>
+      <li>
+        <h3>2-Layer Cake</h3>
+        <p>Classic two-layer sponge with cream filling.</p>
+        <img src="2layer.jpeg" alt="2 Layer Cake" width="250">
+      </li>
+      <li>
+        <h3>Fondant Cake</h3>
+        <p>Beautifully decorated fondant cake for special events.</p>
+        <img src="fondant.jpeg" alt="Fondant Cake" width="250">
+      </li>
+      <li>
+        <h3>Chocolate Ganache Cake</h3>
+        <p>Rich chocolate sponge covered in smooth ganache.</p>
+        <img src="ganache.jpeg" alt="Chocolate Ganache Cake" width="250">
+      </li>
+    </ul>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>👩‍🍳 About Us</h2>
+    <p>At Sweet Delights, we bake with love and passion. Every cake is handcrafted to bring joy to your celebrations.</p>
+  </section>
+
+  <!-- Order Section -->
+  <section id="order">
+    <h2>🛒 Place Your Order</h2>
+    <form>
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" name="name">
+
+      <label for="cake">Choose Cake:</label>
+      <select id="cake" name="cake">
+        <option value="2layer">2-Layer Cake</option>
+        <option value="fondant">Fondant Cake</option>
+        <option value="ganache">Chocolate Ganache Cake</option>
+      </select>
+
+      <label for="quantity">Quantity:</label>
+      <input type="number" id="quantity" name="quantity" min="1" value="1">
+
+      <label for="message">Special Message:</label>
+      <textarea id="message" name="message"></textarea>
+
+      <button type="submit">Submit Order</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>📞 Contact us: +91-9876543210 | 📧 sweetdelights@example.com</p>
+    <p>&copy; 2025 Sweet Delights</p>
+  </footer>
+</body>
+</html>
